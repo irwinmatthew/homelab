@@ -1,11 +1,23 @@
 
 # Personal Homelab
 
+
 ## Overview
 
-A personal homelab designed to develop practical experience in
-Linux systems administration, networking, cybersecurity,
-containerization, and infrastructure monitoring.
+A personal homelab designed to develop practical experience
+in Linux systems administration, networking, cybersecurity,
+containerization, infrastructure automation, and data protection.
+
+As a Cybersecurity student at the University of Nebraska at Omaha
+and a railroad signal maintainer with experience maintaining
+safety-critical infrastructure, I use this environment to expand
+my technical knowledge and develop practical IT and cybersecurity
+skills.
+
+This repository documents completed projects, infrastructure
+design, technical implementations, troubleshooting, and lessons
+learned throughout the development of my homelab.
+
 
 ## Technology Stack
 
