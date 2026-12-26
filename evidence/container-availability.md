@@ -49,6 +49,24 @@ Container running status alone does not establish full application
 functionality. Application-specific health tests provide additional
 validation.
 
+
+
+## Supporting Evidence
+
+Terminal output captured on December 25, 2026, demonstrating:
+
+- Debian Linux operating system verification.
+- Docker version verification.
+- Availability of all 11 deployed containers.
+- Successful health status for four containers.
+
+![Container Availability Validation](../screenshots/container-availability-2026-12-25.png)
+
+*Image edited for privacy to remove identifying information.
+The documented results are based on the original terminal output.*
+
+
+
 ## Skills Demonstrated
 
 - Linux systems administration
